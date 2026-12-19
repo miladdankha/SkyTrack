@@ -1,0 +1,9 @@
+pilote_vols/
+logs/
+_a_ranger/
+_export/
+__pycache__/
+*.pyc
+trafic_verite.csv
+stop_trafic.txt
+arret_serie.txt

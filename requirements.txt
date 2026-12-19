@@ -1,0 +1,15 @@
+# Environnement Python du projet Sky Track (venv « skytrack-env », Python 3.10.11, Windows)
+# Le client airsim est installé depuis Colosseum : pip install -e C:\Colosseum\PythonClient  (version 1.8.1)
+# PyTorch CUDA 12.6 : pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+msgpack-rpc-python==0.4.1
+msgpack-python==0.5.6
+tornado==4.5.3
+numpy==2.2.6
+opencv-python==5.0.0.93
+opencv-contrib-python==5.0.0.93
+ultralytics==8.4.175
+lap==0.5.14
+matplotlib==3.10.9
+pillow==12.3.0
+pyyaml==6.0.3
+psutil==7.2.2

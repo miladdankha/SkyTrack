@@ -1,0 +1,8 @@
+BILAN DES ESSAIS : position de la cible estimée par le drone (caméra seule) comparée à la vraie position de la voiture
+
+voiture           durée  img/s  err méd  err p90  bonne voiture  mauvaise cible   perdue
+trafic_1           120s    8.5     2.1m     2.6m           100%       0.0 s (0x)     0.2s
+trafic_4           120s    8.4     2.1m     2.4m            80%       0.0 s (0x)    19.3s
+
+TOTAL : 2 essais, 240 s ; bonne voiture 90 % du temps, mauvaise cible 0.0 s, perdue 19.6 s.
+(err méd / p90 : écart entre position estimée et vraie quand le drone voit sa cible ; bonne voiture : écart < 5 m)

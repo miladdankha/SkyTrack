@@ -1,0 +1,13 @@
+BILAN DES ESSAIS : position de la cible estimée par le drone (caméra seule) comparée à la vraie position de la voiture
+
+voiture           durée  img/s  err méd  err p90  bonne voiture  mauvaise cible   perdue
+cible_sky_track    120s    9.1     1.8m     2.1m           100%       0.0 s (0x)     0.1s
+trafic_5           120s    9.5     1.9m     2.3m            99%       0.0 s (0x)     0.1s
+trafic_6           120s    9.0     2.1m     2.6m             3%       0.0 s (0x)   112.5s
+trafic_7           120s    6.5     1.8m     2.2m            45%       0.0 s (0x)    61.2s
+trafic_1           120s    8.6     1.1m     1.8m             9%       0.0 s (0x)   105.1s
+trafic_4           120s    9.1     1.9m    12.5m            90%       9.9 s (1x)     0.0s
+  trafic_4 : à t = 110 s, le drone croit voir sa cible mais suit autre chose (> 8 m) pendant 10.4 s  (pilote_20261209_111431)
+
+TOTAL : 6 essais, 720 s ; bonne voiture 58 % du temps, mauvaise cible 9.9 s, perdue 279.1 s.
+(err méd / p90 : écart entre position estimée et vraie quand le drone voit sa cible ; bonne voiture : écart < 5 m)
